@@ -1,0 +1,10 @@
+.header{
+    padding-top: 21px;
+    padding-bottom: 19px;
+    z-index: 4;
+}
+.header__container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
